@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meghana_MV - Firmware & AI Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="loading">
+    
+    <!-- Custom Cursors -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Terminal Boot Sequence -->
+    <div id="preloader">
+        <div class="terminal-loader">
+            <div class="terminal-header">
+                <div class="terminal-title">Meghana_OS v26.0 - Booting Sequence</div>
+                <div class="terminal-controls">
+                    <span class="control close"></span>
+                    <span class="control minimize"></span>
+                    <span class="control maximize"></span>
+                </div>
+            </div>
+            <div class="terminal-body" id="terminal-text"></div>
+        </div>
+    </div>
+
+    <!-- Neural Network / Hardware Node Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <div class="main-content-wrapper">
+        <nav class="glass-nav">
+            <div class="logo">Meghana_MV<span class="pulse-dot"></span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Stack</a></li>
+                <li><a href="#projects">Deployments</a></li>
+                <li><a href="#contact">Ping</a></li>
+            </ul>
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </nav>
+
+        <main>
+            <!-- HERO SECTION -->
+            <section id="home" class="hero section-padding">
+                <div class="hero-content reveal">
+                    <div class="cyber-badge">SYSTEM.READY // 2026</div>
+                    <h1 class="title cyber-glitch" data-text="Meghana_MV">Meghana_MV</h1>
+                    <h2 class="subtitle typewriter-container"><span class="dynamic-text"></span><span class="cursor-blink">_</span></h2>
+                    
+                    <div class="terminal-box" style="margin: 2rem auto; text-align: left; max-width: 600px;">
+                        <div class="terminal-header"><span class="prompt">root@meghana:~#</span> cat profile.txt</div>
+                        <p class="description console-text" style="padding: 1rem;">
+                            > Passionate student of Electronics & Communication Engineering.<br>
+                            > Focus: Designing embedded systems, writing deep software logic, and bridging AI with hardware.<br>
+                            > Status: <span style="color:#00ff41">I build, break, debug, and build again.</span>
+                        </p>
+                    </div>
+
+                    <div class="cta-buttons" style="margin-top: 2rem;">
+                        <a href="#projects" class="btn cyber-btn">Initialize Projects</a>
+                        <a href="#contact" class="btn outline-btn">Establish Connection</a>
+                    </div>
+                </div>
+                <div class="scroll-indicator">
+                    <p style="font-family: 'Fira Code'; font-size: 0.8rem; color: #00f0ff; letter-spacing: 2px;">SCROLL_DOWN</p>
+                    <div class="mouse"><div class="wheel"></div></div>
+                </div>
+            </section>
+
+            <!-- ABOUT SECTION -->
+            <section id="about" class="about section-padding">
+                <div class="container reveal">
+                    <h2 class="section-title">01. <span class="gradient-text">About Node</span></h2>
+                    <div class="about-grid" style="grid-template-columns: 1fr; max-width: 900px; margin: 0 auto;">
+                        <div class="glass-card holographic-border">
+                            <h3><i class="fa-solid fa-microchip" style="color:#00f0ff"></i> Electronics & Comm. Engineer</h3>
+                            <p style="margin-top: 1rem;">I enjoy building practical systems that solve real-world problems — from IoT-based automation to AI-powered applications. My work focuses on combining hardware logic (VLSI/Embedded) and software algorithms to create efficient, scalable solutions.</p>
+                            <p style="margin-top: 1rem;">I believe engineering is not just about learning abstract concepts, but about practically applying them, heavily debugging them, and improving system efficiency continuously.</p>
+                            
+                            <div class="goal-box" style="margin-top: 2rem; padding: 1.5rem; background: rgba(0, 240, 255, 0.05); border-left: 4px solid #00f0ff;">
+                                <h4 style="color: #00f0ff; margin-bottom: 0.5rem; font-family: 'Fira Code';">🎯 Objective_Target</h4>
+                                <p>To become a versatile engineer working across software, hardware, and system design, contributing to impactful technologies at scale.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SKILLS & ROLES SECTION -->
+            <section id="skills" class="skills section-padding">
+                <div class="container reveal">
+                    <h2 class="section-title">02. <span class="gradient-text">Tech Stack</span></h2>
+                    
+                    <div class="projects-grid" style="grid-template-columns: 1fr 1fr; margin-bottom: 3rem;">
+                        <!-- Software Stack -->
+                        <div class="glass-card holographic-border">
+                            <h3 style="border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 0.5rem;"><i class="fa-solid fa-terminal" style="color: #00f0ff;"></i> Software Logic</h3>
+                            
+                            <h4 style="margin: 1.5rem 0 0.5rem; color: #a0a0a0; font-size: 0.9rem;">Languages</h4>
+                            <div class="skills-container"><span class="skill-pill">C</span><span class="skill-pill">C++</span><span class="skill-pill">Python</span></div>
+                            
+                            <h4 style="margin: 1.5rem 0 0.5rem; color: #a0a0a0; font-size: 0.9rem;">Core Competencies</h4>
+                            <div class="skills-container">
+                                <span class="skill-pill">Data Structures & Algorithms</span>
+                                <span class="skill-pill">Object-Oriented Programming</span>
+                                <span class="skill-pill">API Development</span>
+                            </div>
+
+                            <h4 style="margin: 1.5rem 0 0.5rem; color: #a0a0a0; font-size: 0.9rem;">Dev Tools</h4>
+                            <div class="skills-container">
+                                <span class="skill-pill">GitHub</span><span class="skill-pill">Postman</span>
+                                <span class="skill-pill">MATLAB</span>
+                            </div>
+                            
+                            <h4 style="margin: 1.5rem 0 0.5rem; color: #a0a0a0; font-size: 0.9rem;">Analytical</h4>
+                            <div class="skills-container">
+                                <span class="skill-pill">Root Cause Analysis</span>
+                                <span class="skill-pill">Logical Debugging</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Hardware Stack -->
+                        <div class="glass-card holographic-border">
+                            <h3 style="border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 0.5rem;"><i class="fa-solid fa-memory" style="color: #ff007c;"></i> Hardware Architecture</h3>
+                            
+                            <h4 style="margin: 1.5rem 0 0.5rem; color: #a0a0a0; font-size: 0.9rem;">Embedded Systems</h4>
+                            <div class="skills-container">
+                                <span class="skill-pill">Microcontrollers (ESP32, Arduino)</span>
+                                <span class="skill-pill">Sensor Integration</span>
+                                <span class="skill-pill">Circuit Design</span>
+                            </div>
+                            
+                            <h4 style="margin: 1.5rem 0 0.5rem; color: #a0a0a0; font-size: 0.9rem;">VLSI Specifics</h4>
+                            <div class="skills-container">
+                                <span class="skill-pill">CMOS Basics</span>
+                                <span class="skill-pill">Digital Logic Design</span>
+                                <span class="skill-pill">Verilog</span>
+                                <span class="skill-pill">Timing Concepts</span>
+                            </div>
+
+                            <h4 style="margin: 1.5rem 0 0.5rem; color: #a0a0a0; font-size: 0.9rem;">Hardware Tools</h4>
+                            <div class="skills-container">
+                                <span class="skill-pill">Arduino IDE</span><span class="skill-pill">Tinkercad</span>
+                                <span class="skill-pill">Hardware Debugging</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Targeted Capabilities -->
+                    <div class="glass-card holographic-border reveal" style="padding: 3rem;">
+                        <h3 style="text-align: center; margin-bottom: 2.5rem; font-family: 'Fira Code';"><i class="fa-solid fa-crosshairs"></i> Targeted Roles</h3>
+                        <div class="roles-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem;">
+                            <div class="role-module">
+                                <h4 style="color: #00f0ff;"><i class="fa-solid fa-laptop-code"></i> Software (SDE)</h4>
+                                <ul><li>Build applications</li><li>Work with APIs</li><li>Solve algorithmic problems</li></ul>
+                            </div>
+                            <div class="role-module">
+                                <h4 style="color: #ff007c;"><i class="fa-solid fa-microchip"></i> Hardware Roles</h4>
+                                <ul><li>Design embedded systems</li><li>Work with sensors/circuits</li><li>Debug real-world systems</li></ul>
+                            </div>
+                            <div class="role-module">
+                                <h4 style="color: #7928ca;"><i class="fa-solid fa-network-wired"></i> VLSI Roles</h4>
+                                <ul><li>Digital design basics</li><li>Logic analysis</li><li>Chip design fundamentals</li></ul>
+                            </div>
+                            <div class="role-module">
+                                <h4 style="color: #00ff41;"><i class="fa-solid fa-robot"></i> Hybrid Roles</h4>
+                                <ul><li>AI + Embedded Systems</li><li>End-to-end system development</li></ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PROJECTS SECTION -->
+            <section id="projects" class="work section-padding">
+                <div class="container reveal">
+                    <h2 class="section-title">03. <span class="gradient-text">Core Deployments</span></h2>
+                    <div class="projects-grid">
+                        
+                        <!-- Project 1 -->
+                        <div class="project-card glass-card holographic-border">
+                            <div class="project-header" style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom: 1rem;">
+                                <i class="fa-solid fa-stethoscope" style="font-size: 2.5rem; color: #00f0ff;"></i>
+                                <span class="project-status pulse-glow">ONLINE</span>
+                            </div>
+                            <h3 style="color:#fff; margin-bottom: 0.5rem; font-size: 1.5rem;">AI Health Kiosk</h3>
+                            <p class="cyber-tag highlight-blue">AI + EMBEDDED SYSTEM</p>
+                            <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1rem; line-height: 1.6;">AI-powered health screening system for quick preliminary diagnosis in rural environments.</p>
+                            <div style="background: rgba(0,0,0,0.3); padding: 1rem; border-radius: 8px; margin-bottom: 1.5rem;">
+                                <ul class="tech-list">
+                                    <li><i class="fa-solid fa-angle-right"></i> Health Analysis Models</li>
+                                    <li><i class="fa-solid fa-angle-right"></i> Report Generation System</li>
+                                    <li><i class="fa-solid fa-angle-right"></i> Mobile Interface Auth</li>
+                                </ul>
+                            </div>
+                            <div class="tags"><span>Python</span><span>AI Models</span><span>API</span></div>
+                        </div>
+                        
+                        <!-- Project 2 -->
+                        <div class="project-card glass-card holographic-border">
+                            <div class="project-header" style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom: 1rem;">
+                                <i class="fa-solid fa-seedling" style="font-size: 2.5rem; color: #ff007c;"></i>
+                                <span class="project-status pulse-glow" style="color:#ff007c; border-color:#ff007c;">ACTIVE</span>
+                            </div>
+                            <h3 style="color:#fff; margin-bottom: 0.5rem; font-size: 1.5rem;">Smart Watering System</h3>
+                            <p class="cyber-tag highlight-pink">IoT + EMBEDDED SYSTEM</p>
+                            <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1rem; line-height: 1.6;">Automated irrigation module responding asynchronously to real-time soil moisture deltas.</p>
+                            <div style="background: rgba(0,0,0,0.3); padding: 1rem; border-radius: 8px; margin-bottom: 1.5rem;">
+                                <ul class="tech-list" style="color:#ff007c;">
+                                    <li><strong>Hardware Debug:</strong> Solved critical physical voltage drop issue during actuation.</li>
+                                    <li><i class="fa-solid fa-angle-right"></i> Moisture Logic Loop</li>
+                                    <li><i class="fa-solid fa-angle-right"></i> Water Valvo Control</li>
+                                </ul>
+                            </div>
+                            <div class="tags"><span>ESP32</span><span>C</span><span>Sensors</span></div>
+                        </div>
+
+                        <!-- Project 3 -->
+                        <div class="project-card glass-card holographic-border">
+                            <div class="project-header" style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom: 1rem;">
+                                <i class="fa-solid fa-cloud-sun-rain" style="font-size: 2.5rem; color: #7928ca;"></i>
+                                <span class="project-status pulse-glow" style="color:#7928ca; border-color:#7928ca;">LIVE</span>
+                            </div>
+                            <h3 style="color:#fff; margin-bottom: 0.5rem; font-size: 1.5rem;">Weather API Console</h3>
+                            <p class="cyber-tag highlight-purple">SOFTWARE PROJECT</p>
+                            <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1rem; line-height: 1.6;">Real-time weather extraction protocol mapping raw API data into a simple UI.</p>
+                            <div style="background: rgba(0,0,0,0.3); padding: 1rem; border-radius: 8px; margin-bottom: 1.5rem;">
+                                <ul class="tech-list">
+                                    <li><i class="fa-solid fa-angle-right"></i> RESTful Data Fetching</li>
+                                    <li><i class="fa-solid fa-angle-right"></i> Location Mapping Logic</li>
+                                    <li><i class="fa-solid fa-angle-right"></i> Auto-parse JS arrays</li>
+                                </ul>
+                            </div>
+                            <div class="tags"><span>Python</span><span>JS</span><span>APIs</span></div>
+                        </div>
+
+                        <!-- Project 4 (Research) -->
+                        <div class="project-card glass-card holographic-border">
+                            <div class="project-header" style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom: 1rem;">
+                                <i class="fa-solid fa-brain" style="font-size: 2.5rem; color: #00ff41;"></i>
+                                <span class="project-status pulse-glow" style="color:#00ff41; border-color:#00ff41;">RESEARCH</span>
+                            </div>
+                            <h3 style="color:#fff; margin-bottom: 0.5rem; font-size: 1.5rem;">Neuromorphic Edge AI</h3>
+                            <p class="cyber-tag" style="color:#00ff41;">CONCEPTUAL / RESEARCH PROJECT</p>
+                            <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1rem; line-height: 1.6;">Exploring brain-inspired Spiking Neural Network (SNN) architectures to drastically reduce energy consumption in embedded edge devices.</p>
+                            <div style="background: rgba(0,0,0,0.3); padding: 1rem; border-radius: 8px; margin-bottom: 1.5rem;">
+                                <ul class="tech-list">
+                                    <li><strong style="color:#00f0ff;">Problem:</strong> Trad-AI models are power-inefficient for the Edge.</li>
+                                    <li><strong style="color:#ff007c;">Approach:</strong> Study SNNs & event-driven computation models.</li>
+                                    <li><strong style="color:#7928ca;">Impact:</strong> Low-power real-time intelligent processing.</li>
+                                </ul>
+                            </div>
+                            <div class="tags"><span>SNNs</span><span>Edge AI</span><span>Low-Power Embedded</span></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CONTACT SECTION -->
+            <section id="contact" class="contact section-padding">
+                <div class="container reveal">
+                    <div class="contact-wrapper glass-card holographic-border" style="grid-template-columns: 1fr; max-width: 800px; margin: 0 auto; padding: 4rem;">
+                        <h2 class="section-title" style="margin-bottom: 1.5rem;">04. <span class="gradient-text">Establish Link</span></h2>
+                        
+                        <div class="status-terminal" style="background: #000; border: 1px solid rgba(0,240,255,0.3); padding: 1.5rem; border-radius: 8px; font-family: 'Fira Code'; margin-bottom: 2.5rem;">
+                            <p style="color: #00ff41; margin-bottom: 0.5rem;">[SYSTEM STATUS: ONLINE]</p>
+                            <p style="color: #00f0ff; margin-bottom: 0.5rem;">AVAILABLE FOR -> INTERNSHIPS | FREELANCE | COLLABORATION</p>
+                            <p style="color: #a0a0a0;">Estimated latency (response time): < 24 hours.</p>
+                        </div>
+
+                        <div style="display: flex; flex-direction: column; align-items: center; gap: 2rem;">
+                            <a href="mailto:meghanamv62@gmail.com" class="btn cyber-btn" style="font-size: 1.2rem; width: 100%; max-width: 400px; text-align: center;">
+                                <i class="fa-solid fa-envelope"></i> meghanamv62@gmail.com
+                            </a>
+
+                            <div class="social-links" style="display:flex; justify-content:center; gap:2rem;">
+                                <a href="https://github.com/MeghanaMv1303" target="_blank" class="social-icon cyber-icon"><i class="fa-brands fa-github"></i></a>
+                                <a href="https://www.linkedin.com/in/meghana-mv-2b7ab62a6" target="_blank" class="social-icon cyber-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <div style="font-family: 'Fira Code'; color: #00f0ff; margin-bottom: 1rem;">/// DESIGNED FOR NEXT_LEVEL_ENGINEERING ///</div>
+            <p>&copy; 2026 Meghana_MV. All circuits operational.</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
